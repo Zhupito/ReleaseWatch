@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ReleaseWatch · Model operations</title><link rel="stylesheet" href="/static/style.css"><script defer src="/static/app.js"></script></head>
+<body><header><strong>ReleaseWatch</strong><a href="/docs">API reference</a></header><main>
+<h1>Release monitor</h1>
+<section><form id="time"><label>Event checkpoint <input id="seq" type="number" min="1" placeholder="Latest"></label><button>Inspect</button><button type="button" id="latest">Latest</button></form>
+<p id="summary" aria-live="polite">Loading journal…</p><p class="alert" id="error" role="alert"></p></section>
+<div class="grid"><section><h2>Routing</h2><div id="routes"></div></section><section><h2>Traffic mix</h2><div id="drift"></div></section></div>
+<section><h2>Subgroup evidence</h2><p>Wrong handoffs are counted on paired, labeled requests. The range includes every possible label on the remaining requests.</p><div class="scroll"><table><thead><tr><th>Surface</th><th>Labeled / total</th><th>Wrong · stable / candidate</th><th>Extra wrong rate</th><th>Full-cohort range</th></tr></thead><tbody id="slices"></tbody></table></div>
+<details><summary>Requests misrouted only by the candidate</summary><div id="inspect"></div><pre id="example"></pre></details></section>
+<section><h2>Release history</h2><p>Select an evidence checkpoint to reconstruct a decision. History shows decisions through the displayed checkpoint.</p><div id="history"></div></section>
+<section><h2>Operator action</h2><form id="action"><label>Action <select id="choice"><option>promote</option><option>rollback</option></select></label><label>Reason <input id="reason" maxlength="400" required></label><button>Apply to latest release</button></form><p>Historical views are read-only. Manual rollback is available when the candidate is active.</p></section>
+</main></body></html>

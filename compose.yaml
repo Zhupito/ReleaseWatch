@@ -1,0 +1,13 @@
+x-service: &service
+  build: .
+  volumes:
+    - journal:/state
+services:
+  api:
+    <<: *service
+    ports: ["127.0.0.1:8080:8080"]
+  shadow:
+    <<: *service
+    command: ["python","-m","releasewatch.worker"]
+volumes:
+  journal:

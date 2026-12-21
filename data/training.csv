@@ -1,0 +1,81 @@
+id,team,text
+train-001,access,The sign in screen keeps reloading
+train-002,access,Please reset my password
+train-003,access,I lost my second factor device
+train-004,access,Our SSO login was rejected
+train-005,access,My invite link has expired
+train-006,access,I am locked out of my account
+train-007,access,No verification email arrived
+train-008,access,The authenticator code is rejected
+train-009,access,New teammate cannot accept the invitation
+train-010,access,Which roles allow workspace login?
+train-011,access,We cannot sign in after changing domains
+train-012,access,Password reset sends me to a blank sign in page
+train-013,access,Please restore access to my workspace
+train-014,access,I need a new recovery code
+train-015,access,Our login session expires every minute
+train-016,access,The sign in link expired before I used it
+train-017,access,My verification code never arrives
+train-018,access,Who can unlock my account?
+train-019,access,I replaced my phone and lost the authenticator
+train-020,access,SSO redirect loops after login
+train-021,billing,My invoice has the wrong address
+train-022,billing,I was charged twice this month
+train-023,billing,Please refund the duplicate charge
+train-024,billing,Update the VAT number on my bill
+train-025,billing,Our subscription renewal cost is incorrect
+train-026,billing,My card payment failed
+train-027,billing,I need an invoice for last month
+train-028,billing,Why did our plan price increase?
+train-029,billing,Change the billing contact
+train-030,billing,We paid but you sent a payment reminder
+train-031,billing,Two charges appeared for one subscription
+train-032,billing,Please cancel the paid plan
+train-033,billing,Apply our tax exemption to the invoice
+train-034,billing,My receipt shows the wrong total
+train-035,billing,The credit note has the wrong amount
+train-036,billing,Why is there a renewal charge after cancellation?
+train-037,billing,How do I change our payment card?
+train-038,billing,Please correct the address on my receipt
+train-039,billing,Remove the extra seat charge
+train-040,billing,Where is the refund for the canceled plan?
+train-041,exports,The exported CSV is empty
+train-042,exports,My downloaded report has no rows
+train-043,exports,PDF export drops the final page
+train-044,exports,The download button does nothing
+train-045,exports,Our spreadsheet is missing columns
+train-046,exports,Can I export filtered results?
+train-047,exports,The CSV has garbled characters
+train-048,exports,The report download times out
+train-049,exports,I get a blank PDF from the export menu
+train-050,exports,Exported totals are truncated in Excel
+train-051,exports,How do I download my report?
+train-052,exports,The export file is corrupt
+train-053,exports,The spreadsheet export swaps the dates
+train-054,exports,Downloaded CSV rows are duplicated
+train-055,exports,Can you fix the missing export headers?
+train-056,exports,The generated PDF clipped the right column
+train-057,exports,My report download never finishes
+train-058,exports,Our exported sheet lost decimal precision
+train-059,exports,The downloaded file has an extra column
+train-060,exports,Export selected rows to a spreadsheet
+train-061,integrations,The webhook endpoint stopped receiving events
+train-062,integrations,The CRM connector stopped syncing
+train-063,integrations,Our API token is rejected by the integration
+train-064,integrations,The Slack integration sends duplicate alerts
+train-065,integrations,The connector import fails for new records
+train-066,integrations,No webhook deliveries reached the endpoint
+train-067,integrations,API callbacks return a timeout
+train-068,integrations,How do I reconnect the Salesforce integration?
+train-069,integrations,The sync job keeps retrying
+train-070,integrations,The API client cannot refresh its token
+train-071,integrations,Our webhook signature verification fails
+train-072,integrations,The CRM sync lost yesterday's updates
+train-073,integrations,A callback was delivered twice
+train-074,integrations,How do I enable the Teams connector?
+train-075,integrations,The nightly sync imports duplicate contacts
+train-076,integrations,A third party integration cannot read our records
+train-077,integrations,The integration token expired overnight
+train-078,integrations,Webhooks arrive in the wrong order
+train-079,integrations,The CRM connector reports a schema error
+train-080,integrations,Where are the delivery logs for the webhook?

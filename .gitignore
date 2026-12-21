@@ -1,0 +1,14 @@
+.venv/
+.releasewatch/
+__pycache__/
+.ruff_cache/
+*.py[cod]
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+examples/my-incident.json
+
+# Local replay output and scratch reports
+examples/check.json
+examples/local-replay.json
+examples/incident-local.json

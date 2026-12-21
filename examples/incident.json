@@ -1,0 +1,674 @@
+{
+  "registry": {
+    "stable": {
+      "version": "stable",
+      "weight_hash": "a67ff1ad1eb5e461d2cd07a1a70831fe4a5673034fcc2561fd3e5474b8412ecd",
+      "cutoff": 0.56,
+      "inference_schema": 1
+    },
+    "candidate": {
+      "version": "candidate",
+      "weight_hash": "a67ff1ad1eb5e461d2cd07a1a70831fe4a5673034fcc2561fd3e5474b8412ecd",
+      "cutoff": 0.31,
+      "inference_schema": 1
+    }
+  },
+  "checkpoints": {
+    "pilot_before_labels": {
+      "as_of": 37,
+      "epoch": 1,
+      "active": "stable",
+      "requests": 18,
+      "matched_predictions": 18,
+      "labels_visible": 0,
+      "paired_labels": 0,
+      "shadow_pending": 0,
+      "shadow_failed": 0,
+      "operational": {
+        "stable": {
+          "predictions": 18,
+          "reviews": 4,
+          "p95_inference_ms": 0.068724
+        },
+        "candidate": {
+          "predictions": 18,
+          "reviews": 0,
+          "p95_inference_ms": 0.094022
+        }
+      },
+      "review_reduction": 0.2222222222222222,
+      "surfaces": {
+        "workspace": {
+          "extra_wrong_bounds": [
+            0.0,
+            0.25
+          ],
+          "requests": 12,
+          "paired_labels": 0,
+          "label_coverage": 0.0,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": null
+        },
+        "connectors": {
+          "extra_wrong_bounds": [
+            0.0,
+            0.16666666666666666
+          ],
+          "requests": 6,
+          "paired_labels": 0,
+          "label_coverage": 0.0,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": null
+        }
+      },
+      "mix": {
+        "workspace": 0.6666666666666666,
+        "connectors": 0.3333333333333333
+      },
+      "reference_requests": 0,
+      "mix_drift_bits": null,
+      "drift_alert": false,
+      "candidate_only_wrong_ids": [],
+      "insufficient_surfaces": [
+        "workspace",
+        "connectors"
+      ],
+      "violating_surfaces": [],
+      "recommendation": "hold",
+      "policy": {
+        "min_per_surface": 6,
+        "min_label_coverage": 0.8,
+        "max_extra_wrong_rate": 0.1,
+        "min_review_reduction": 0.05,
+        "drift_alert_bits": 0.08
+      }
+    },
+    "pilot_ready": {
+      "as_of": 55,
+      "epoch": 1,
+      "active": "stable",
+      "requests": 18,
+      "matched_predictions": 18,
+      "labels_visible": 18,
+      "paired_labels": 18,
+      "shadow_pending": 0,
+      "shadow_failed": 0,
+      "operational": {
+        "stable": {
+          "predictions": 18,
+          "reviews": 4,
+          "p95_inference_ms": 0.068724
+        },
+        "candidate": {
+          "predictions": 18,
+          "reviews": 0,
+          "p95_inference_ms": 0.094022
+        }
+      },
+      "review_reduction": 0.2222222222222222,
+      "surfaces": {
+        "workspace": {
+          "extra_wrong_bounds": [
+            0.0,
+            0.0
+          ],
+          "requests": 12,
+          "paired_labels": 12,
+          "label_coverage": 1.0,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": 0.0
+        },
+        "connectors": {
+          "extra_wrong_bounds": [
+            0.0,
+            0.0
+          ],
+          "requests": 6,
+          "paired_labels": 6,
+          "label_coverage": 1.0,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": 0.0
+        }
+      },
+      "mix": {
+        "workspace": 0.6666666666666666,
+        "connectors": 0.3333333333333333
+      },
+      "reference_requests": 0,
+      "mix_drift_bits": null,
+      "drift_alert": false,
+      "candidate_only_wrong_ids": [],
+      "insufficient_surfaces": [],
+      "violating_surfaces": [],
+      "recommendation": "promote",
+      "policy": {
+        "min_per_surface": 6,
+        "min_label_coverage": 0.8,
+        "max_extra_wrong_rate": 0.1,
+        "min_review_reduction": 0.05,
+        "drift_alert_bits": 0.08
+      }
+    },
+    "new_mix_no_labels": {
+      "as_of": 80,
+      "epoch": 2,
+      "active": "candidate",
+      "requests": 12,
+      "matched_predictions": 12,
+      "labels_visible": 0,
+      "paired_labels": 0,
+      "shadow_pending": 0,
+      "shadow_failed": 0,
+      "operational": {
+        "stable": {
+          "predictions": 12,
+          "reviews": 9,
+          "p95_inference_ms": 0.028673
+        },
+        "candidate": {
+          "predictions": 12,
+          "reviews": 0,
+          "p95_inference_ms": 0.03349
+        }
+      },
+      "review_reduction": 0.75,
+      "surfaces": {
+        "workspace": {
+          "extra_wrong_bounds": null,
+          "requests": 0,
+          "paired_labels": 0,
+          "label_coverage": null,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": null
+        },
+        "connectors": {
+          "extra_wrong_bounds": [
+            0.0,
+            0.75
+          ],
+          "requests": 12,
+          "paired_labels": 0,
+          "label_coverage": 0.0,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": null
+        }
+      },
+      "mix": {
+        "workspace": 0.0,
+        "connectors": 1.0
+      },
+      "reference_requests": 18,
+      "mix_drift_bits": 0.4591479170272448,
+      "drift_alert": true,
+      "candidate_only_wrong_ids": [],
+      "insufficient_surfaces": [
+        "workspace",
+        "connectors"
+      ],
+      "violating_surfaces": [],
+      "recommendation": "hold",
+      "policy": {
+        "min_per_surface": 6,
+        "min_label_coverage": 0.8,
+        "max_extra_wrong_rate": 0.1,
+        "min_review_reduction": 0.05,
+        "drift_alert_bits": 0.08
+      }
+    },
+    "first_four_labels": {
+      "as_of": 84,
+      "epoch": 2,
+      "active": "candidate",
+      "requests": 12,
+      "matched_predictions": 12,
+      "labels_visible": 4,
+      "paired_labels": 4,
+      "shadow_pending": 0,
+      "shadow_failed": 0,
+      "operational": {
+        "stable": {
+          "predictions": 12,
+          "reviews": 9,
+          "p95_inference_ms": 0.028673
+        },
+        "candidate": {
+          "predictions": 12,
+          "reviews": 0,
+          "p95_inference_ms": 0.03349
+        }
+      },
+      "review_reduction": 0.75,
+      "surfaces": {
+        "workspace": {
+          "extra_wrong_bounds": null,
+          "requests": 0,
+          "paired_labels": 0,
+          "label_coverage": null,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": null
+        },
+        "connectors": {
+          "extra_wrong_bounds": [
+            0.3333333333333333,
+            0.75
+          ],
+          "requests": 12,
+          "paired_labels": 4,
+          "label_coverage": 0.3333333333333333,
+          "wrong": {
+            "stable": 0,
+            "candidate": 4
+          },
+          "extra_wrong_rate": 1.0
+        }
+      },
+      "mix": {
+        "workspace": 0.0,
+        "connectors": 1.0
+      },
+      "reference_requests": 18,
+      "mix_drift_bits": 0.4591479170272448,
+      "drift_alert": true,
+      "candidate_only_wrong_ids": [
+        "shift-1",
+        "shift-2",
+        "shift-3",
+        "shift-4"
+      ],
+      "insufficient_surfaces": [
+        "workspace",
+        "connectors"
+      ],
+      "violating_surfaces": [],
+      "recommendation": "hold",
+      "policy": {
+        "min_per_surface": 6,
+        "min_label_coverage": 0.8,
+        "max_extra_wrong_rate": 0.1,
+        "min_review_reduction": 0.05,
+        "drift_alert_bits": 0.08
+      }
+    },
+    "incident_labeled": {
+      "as_of": 92,
+      "epoch": 2,
+      "active": "candidate",
+      "requests": 12,
+      "matched_predictions": 12,
+      "labels_visible": 12,
+      "paired_labels": 12,
+      "shadow_pending": 0,
+      "shadow_failed": 0,
+      "operational": {
+        "stable": {
+          "predictions": 12,
+          "reviews": 9,
+          "p95_inference_ms": 0.028673
+        },
+        "candidate": {
+          "predictions": 12,
+          "reviews": 0,
+          "p95_inference_ms": 0.03349
+        }
+      },
+      "review_reduction": 0.75,
+      "surfaces": {
+        "workspace": {
+          "extra_wrong_bounds": null,
+          "requests": 0,
+          "paired_labels": 0,
+          "label_coverage": null,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": null
+        },
+        "connectors": {
+          "extra_wrong_bounds": [
+            0.6666666666666666,
+            0.6666666666666666
+          ],
+          "requests": 12,
+          "paired_labels": 12,
+          "label_coverage": 1.0,
+          "wrong": {
+            "stable": 3,
+            "candidate": 11
+          },
+          "extra_wrong_rate": 0.6666666666666666
+        }
+      },
+      "mix": {
+        "workspace": 0.0,
+        "connectors": 1.0
+      },
+      "reference_requests": 18,
+      "mix_drift_bits": 0.4591479170272448,
+      "drift_alert": true,
+      "candidate_only_wrong_ids": [
+        "shift-1",
+        "shift-2",
+        "shift-3",
+        "shift-4",
+        "shift-6",
+        "shift-7",
+        "shift-8",
+        "shift-11"
+      ],
+      "insufficient_surfaces": [
+        "workspace"
+      ],
+      "violating_surfaces": [
+        "connectors"
+      ],
+      "recommendation": "rollback",
+      "policy": {
+        "min_per_surface": 6,
+        "min_label_coverage": 0.8,
+        "max_extra_wrong_rate": 0.1,
+        "min_review_reduction": 0.05,
+        "drift_alert_bits": 0.08
+      }
+    },
+    "after_rollback": {
+      "as_of": 95,
+      "epoch": 3,
+      "active": "stable",
+      "requests": 1,
+      "matched_predictions": 1,
+      "labels_visible": 0,
+      "paired_labels": 0,
+      "shadow_pending": 0,
+      "shadow_failed": 0,
+      "operational": {
+        "stable": {
+          "predictions": 1,
+          "reviews": 1,
+          "p95_inference_ms": 0.027652
+        },
+        "candidate": {
+          "predictions": 1,
+          "reviews": 0,
+          "p95_inference_ms": 0.026249
+        }
+      },
+      "review_reduction": 1.0,
+      "surfaces": {
+        "workspace": {
+          "extra_wrong_bounds": null,
+          "requests": 0,
+          "paired_labels": 0,
+          "label_coverage": null,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": null
+        },
+        "connectors": {
+          "extra_wrong_bounds": [
+            0.0,
+            1.0
+          ],
+          "requests": 1,
+          "paired_labels": 0,
+          "label_coverage": 0.0,
+          "wrong": {
+            "stable": 0,
+            "candidate": 0
+          },
+          "extra_wrong_rate": null
+        }
+      },
+      "mix": {
+        "workspace": 0.0,
+        "connectors": 1.0
+      },
+      "reference_requests": 18,
+      "mix_drift_bits": 0.4591479170272448,
+      "drift_alert": true,
+      "candidate_only_wrong_ids": [],
+      "insufficient_surfaces": [
+        "workspace",
+        "connectors"
+      ],
+      "violating_surfaces": [],
+      "recommendation": "hold",
+      "policy": {
+        "min_per_surface": 6,
+        "min_label_coverage": 0.8,
+        "max_extra_wrong_rate": 0.1,
+        "min_review_reduction": 0.05,
+        "drift_alert_bits": 0.08
+      }
+    }
+  },
+  "decisions": [
+    {
+      "action": "initialize",
+      "active": "stable",
+      "epoch": 1,
+      "manifests": {
+        "candidate": {
+          "cutoff": 0.31,
+          "inference_schema": 1,
+          "version": "candidate",
+          "weight_hash": "a67ff1ad1eb5e461d2cd07a1a70831fe4a5673034fcc2561fd3e5474b8412ecd"
+        },
+        "stable": {
+          "cutoff": 0.56,
+          "inference_schema": 1,
+          "version": "stable",
+          "weight_hash": "a67ff1ad1eb5e461d2cd07a1a70831fe4a5673034fcc2561fd3e5474b8412ecd"
+        }
+      },
+      "policy_hash": "3dc94733cd76f1a85f8a6ef12a8653778af2f75f887001940355ff55dd37fd20",
+      "reason": "Start shadow pilot.",
+      "registry": "02b0e777d31846ab9ebb4474e6bf821304964cc28538e117e7cfd7f6a19e0889",
+      "seq": 1
+    },
+    {
+      "action": "promote",
+      "active": "candidate",
+      "epoch": 2,
+      "evidence": {
+        "active": "stable",
+        "as_of": 55,
+        "candidate_only_wrong_ids": [],
+        "drift_alert": false,
+        "epoch": 1,
+        "insufficient_surfaces": [],
+        "labels_visible": 18,
+        "matched_predictions": 18,
+        "mix": {
+          "connectors": 0.3333333333333333,
+          "workspace": 0.6666666666666666
+        },
+        "mix_drift_bits": null,
+        "operational": {
+          "candidate": {
+            "p95_inference_ms": 0.094022,
+            "predictions": 18,
+            "reviews": 0
+          },
+          "stable": {
+            "p95_inference_ms": 0.068724,
+            "predictions": 18,
+            "reviews": 4
+          }
+        },
+        "paired_labels": 18,
+        "policy": {
+          "drift_alert_bits": 0.08,
+          "max_extra_wrong_rate": 0.1,
+          "min_label_coverage": 0.8,
+          "min_per_surface": 6,
+          "min_review_reduction": 0.05
+        },
+        "recommendation": "promote",
+        "reference_requests": 0,
+        "requests": 18,
+        "review_reduction": 0.2222222222222222,
+        "shadow_failed": 0,
+        "shadow_pending": 0,
+        "surfaces": {
+          "connectors": {
+            "extra_wrong_bounds": [
+              0.0,
+              0.0
+            ],
+            "extra_wrong_rate": 0.0,
+            "label_coverage": 1.0,
+            "paired_labels": 6,
+            "requests": 6,
+            "wrong": {
+              "candidate": 0,
+              "stable": 0
+            }
+          },
+          "workspace": {
+            "extra_wrong_bounds": [
+              0.0,
+              0.0
+            ],
+            "extra_wrong_rate": 0.0,
+            "label_coverage": 1.0,
+            "paired_labels": 12,
+            "requests": 12,
+            "wrong": {
+              "candidate": 0,
+              "stable": 0
+            }
+          }
+        },
+        "violating_surfaces": []
+      },
+      "evidence_sha256": "8a5403aab11aa9ae220800dd63f657578ebc697f76e920283bc0abed6a1b320e",
+      "policy_hash": "3dc94733cd76f1a85f8a6ef12a8653778af2f75f887001940355ff55dd37fd20",
+      "reason": "Pilot met coverage and subgroup gates.",
+      "registry": "02b0e777d31846ab9ebb4474e6bf821304964cc28538e117e7cfd7f6a19e0889",
+      "seq": 56
+    },
+    {
+      "action": "rollback",
+      "active": "stable",
+      "epoch": 3,
+      "evidence": {
+        "active": "candidate",
+        "as_of": 92,
+        "candidate_only_wrong_ids": [
+          "shift-1",
+          "shift-2",
+          "shift-3",
+          "shift-4",
+          "shift-6",
+          "shift-7",
+          "shift-8",
+          "shift-11"
+        ],
+        "drift_alert": true,
+        "epoch": 2,
+        "insufficient_surfaces": [
+          "workspace"
+        ],
+        "labels_visible": 12,
+        "matched_predictions": 12,
+        "mix": {
+          "connectors": 1.0,
+          "workspace": 0.0
+        },
+        "mix_drift_bits": 0.4591479170272448,
+        "operational": {
+          "candidate": {
+            "p95_inference_ms": 0.03349,
+            "predictions": 12,
+            "reviews": 0
+          },
+          "stable": {
+            "p95_inference_ms": 0.028673,
+            "predictions": 12,
+            "reviews": 9
+          }
+        },
+        "paired_labels": 12,
+        "policy": {
+          "drift_alert_bits": 0.08,
+          "max_extra_wrong_rate": 0.1,
+          "min_label_coverage": 0.8,
+          "min_per_surface": 6,
+          "min_review_reduction": 0.05
+        },
+        "recommendation": "rollback",
+        "reference_requests": 18,
+        "requests": 12,
+        "review_reduction": 0.75,
+        "shadow_failed": 0,
+        "shadow_pending": 0,
+        "surfaces": {
+          "connectors": {
+            "extra_wrong_bounds": [
+              0.6666666666666666,
+              0.6666666666666666
+            ],
+            "extra_wrong_rate": 0.6666666666666666,
+            "label_coverage": 1.0,
+            "paired_labels": 12,
+            "requests": 12,
+            "wrong": {
+              "candidate": 11,
+              "stable": 3
+            }
+          },
+          "workspace": {
+            "extra_wrong_bounds": null,
+            "extra_wrong_rate": null,
+            "label_coverage": null,
+            "paired_labels": 0,
+            "requests": 0,
+            "wrong": {
+              "candidate": 0,
+              "stable": 0
+            }
+          }
+        },
+        "violating_surfaces": [
+          "connectors"
+        ]
+      },
+      "evidence_sha256": "cc1b7b7e54d9d664a1966aa9a7e05f1a46ce029d5c43e705ca32bf859ab58802",
+      "policy_hash": "3dc94733cd76f1a85f8a6ef12a8653778af2f75f887001940355ff55dd37fd20",
+      "reason": "Connector handoffs exceeded the extra-error limit.",
+      "registry": "02b0e777d31846ab9ebb4474e6bf821304964cc28538e117e7cfd7f6a19e0889",
+      "seq": 93
+    }
+  ],
+  "probe": {
+    "id": "followup-1",
+    "seq": 94,
+    "epoch": 3,
+    "served_version": "stable",
+    "route": "review"
+  }
+}

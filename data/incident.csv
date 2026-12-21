@@ -1,0 +1,32 @@
+id,batch,surface,gold,text
+pilot_workspace-1,pilot_workspace,workspace,access,I lost the sign in invitation
+pilot_workspace-2,pilot_workspace,workspace,billing,Our renewal charge looks unusually high
+pilot_workspace-3,pilot_workspace,workspace,exports,Download the updated spreadsheet please
+pilot_workspace-4,pilot_workspace,workspace,access,Need a replacement password reset link
+pilot_workspace-5,pilot_workspace,workspace,billing,Refund never appeared on our statement
+pilot_workspace-6,pilot_workspace,workspace,exports,PDF export cuts the summary
+pilot_workspace-7,pilot_workspace,workspace,billing,Card charged after we canceled
+pilot_workspace-8,pilot_workspace,workspace,access,Unable to unlock the workspace
+pilot_workspace-9,pilot_workspace,workspace,exports,Some CSV headers are broken
+pilot_workspace-10,pilot_workspace,workspace,access,Login loops on a new device
+pilot_workspace-11,pilot_workspace,workspace,billing,Invoice has a typo
+pilot_workspace-12,pilot_workspace,workspace,exports,Exporting the report timed out
+pilot_connectors-1,pilot_connectors,connectors,integrations,Salesforce connector fails to sync today
+pilot_connectors-2,pilot_connectors,connectors,integrations,Our webhook endpoint misses every delivery
+pilot_connectors-3,pilot_connectors,connectors,integrations,The API client keeps retrying calls
+pilot_connectors-4,pilot_connectors,connectors,integrations,Connector import skips recent contacts
+pilot_connectors-5,pilot_connectors,connectors,integrations,Our external CRM sync stopped again
+pilot_connectors-6,pilot_connectors,connectors,integrations,Events missing from callback delivery
+shift-1,shift,connectors,integrations,Invoices are correct but our partner feed has stopped
+shift-2,shift,connectors,integrations,"Login works, yet our partner feed is stale"
+shift-3,shift,connectors,integrations,The spreadsheet is correct locally but never reaches our partner
+shift-4,shift,connectors,integrations,Our invoice is fine; the downstream feed never arrived
+shift-5,shift,connectors,integrations,I can download the report; the downstream copy is stale
+shift-6,shift,connectors,integrations,The password reset worked; linked contacts are stale
+shift-7,shift,connectors,integrations,CSV is complete here but missing in the connected app
+shift-8,shift,connectors,integrations,The billing page loads; its partner mirror never updates
+shift-9,shift,connectors,integrations,The login issue is solved. External records stopped arriving
+shift-10,shift,connectors,integrations,The export file opens fine; upstream changes are absent
+shift-11,shift,connectors,integrations,My receipt looks right. The partner feed still fails
+shift-12,shift,connectors,integrations,The invoice total is correct. The downstream mirror froze
+followup-1,followup,connectors,integrations,Login works but our partner feed is stale today
